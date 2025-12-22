@@ -37,7 +37,7 @@ dependencies {
     annotationProcessor 'org.projectlombok:lombok-mapstruct-binding:0.2.0'
 
     implementation("org.springframework.boot:spring-boot-starter-data-mongodb")
-    testImplementation("org.testcontainers:mongodb:1.19.3")
+    testImplementation("org.testcontainers:mongodb:1.21.4")
 
     implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:2.8.6'
 
@@ -45,7 +45,7 @@ dependencies {
 
     implementation 'org.springframework.boot:spring-boot-starter-cache'
 
-    testImplementation 'org.testcontainers:mongodb:1.19.3'
+    testImplementation 'org.testcontainers:mongodb:1.21.4'
 
     implementation 'org.springframework.boot:spring-boot-starter-data-redis'
 
@@ -54,7 +54,7 @@ dependencies {
     // kafka-listener mode
     implementation 'org.springframework.kafka:spring-kafka'
 
-    testImplementation 'org.testcontainers:kafka:1.21.3'
+    testImplementation 'org.testcontainers:kafka:1.21.4'
 
     testImplementation 'commons-codec:commons-codec:1.18.0'
 }
