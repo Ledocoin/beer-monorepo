@@ -48,7 +48,7 @@ dependencies {
 
     implementation 'org.postgresql:postgresql:42.6.0'
 
-    testImplementation 'org.testcontainers:postgresql:1.19.0'
+    testImplementation 'org.testcontainers:postgresql:1.21.4'
 
     implementation "com.squareup.okhttp3:okhttp:4.12.0"
 
@@ -59,7 +59,7 @@ dependencies {
     // kafka-listener mode
     implementation "org.springframework.kafka:spring-kafka"
 
-    testImplementation "org.testcontainers:kafka:1.21.3"
+    testImplementation "org.testcontainers:kafka:1.21.4"
 
     testImplementation "commons-codec:commons-codec:1.18.0"
 
